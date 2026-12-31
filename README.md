@@ -1,6 +1,6 @@
 <div align="center">
 
-# Mohammed Akseer VP
+# MOHAMMED AKSEER VP
 
 ### AI & Data Science Student · Developer · Innovation Enthusiast
 
