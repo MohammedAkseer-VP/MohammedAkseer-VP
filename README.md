@@ -7,10 +7,10 @@
 Building intelligent solutions at the intersection of **AI, software, and real-world impact**.
 
 <p>
-  <a href="https://github.com/YOUR_GITHUB_USERNAME">
+  <a href="https://github.com/MohammedAkseer-VP">
     <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
   </a>
-  <a href="https://www.linkedin.com/in/YOUR_LINKEDIN_USERNAME/">
+  <a href="https://www.linkedin.com/">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
   </a>
 </p>
@@ -83,11 +83,11 @@ An exploratory robotics project combining an expressive display, microcontroller
 
 <div align="center">
 
-<!-- Replace YOUR_GITHUB_USERNAME in the image URLs below with your GitHub username. -->
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&rank_icon=github&theme=tokyonight&hide_border=true" alt="GitHub statistics"/>
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&theme=tokyonight&hide_border=true" alt="Most used languages"/>
+<!-- Replace MohammedAkseer-VP in the image URLs below with your GitHub username. -->
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=MohammedAkseer-VP&show_icons=true&rank_icon=github&theme=tokyonight&hide_border=true" alt="GitHub statistics"/>
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MohammedAkseer-VP&layout=compact&theme=tokyonight&hide_border=true" alt="Most used languages"/>
 
-<img src="https://streak-stats.demolab.com?user=YOUR_GITHUB_USERNAME&theme=tokyonight&hide_border=true" alt="GitHub contribution streak"/>
+<img src="https://streak-stats.demolab.com?user=MohammedAkseer-VP&theme=tokyonight&hide_border=true" alt="GitHub contribution streak"/>
 
 </div>
 
@@ -95,8 +95,8 @@ An exploratory robotics project combining an expressive display, microcontroller
 
 I'm always glad to connect with developers, innovators, and curious minds.
 
-- **GitHub:** https://github.com/YOUR_GITHUB_USERNAME
-- **LinkedIn:** https://www.linkedin.com/in/YOUR_LINKEDIN_USERNAME/
+- **GitHub:** https://github.com/MohammedAkseer-VP
+- **LinkedIn:** Add your LinkedIn profile URL when ready.
 
 ---
 
