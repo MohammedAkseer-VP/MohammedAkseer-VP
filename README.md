@@ -83,10 +83,6 @@ An exploratory robotics project combining an expressive display, microcontroller
 
 <div align="center">
 
-<!-- Replace MohammedAkseer-VP in the image URLs below with your GitHub username. -->
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=MohammedAkseer-VP&show_icons=true&rank_icon=github&theme=tokyonight&hide_border=true" alt="GitHub statistics"/>
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MohammedAkseer-VP&layout=compact&theme=tokyonight&hide_border=true" alt="Most used languages"/>
-
 <img src="https://streak-stats.demolab.com?user=MohammedAkseer-VP&theme=tokyonight&hide_border=true" alt="GitHub contribution streak"/>
 
 </div>
